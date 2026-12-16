@@ -7,6 +7,7 @@ import { BookingSection } from './components/BookingSection';
 import { BrowProductsSection } from './components/BrowProductsSection';
 import { LocationSection } from './components/LocationSection';
 import { Footer } from './components/Footer';
+import { WhatsAppFloat } from './components/WhatsAppFloat';
 import { PROCEDURES } from './data/brand';
 
 export default function App() {
@@ -66,6 +67,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <WhatsAppFloat />
     </div>
   );
 }
